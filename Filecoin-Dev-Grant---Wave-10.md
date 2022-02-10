@@ -16,7 +16,7 @@ Implement & extend the multiple smart contracts that:
 - [x] Will use Identity-Link Services to link Github account to Ethereum addresses https://github.com/Discovery-Labs/dCompass/blob/staging/packages/dapp/src/components/custom/profile/AddGithubAccountScreen.tsx
 - [ ] Will build a chainlink external adapter (deproritized to focus on the quest completion and reward claims)
 
-**Milestone 3** - 3 months
+**Milestone 3** - 2 months
 - [ ] Distribute rewards to users going through pathways & quests
 - [ ] Protocol fee on pathway & quest creation
 - [ ] Browse public profiles and display badges unlocked
