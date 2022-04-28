@@ -17,9 +17,9 @@ Implement & extend the multiple smart contracts that:
 - [ ] Will build a chainlink external adapter (deproritized to focus on the quest completion and reward claims)
 
 **Milestone 3** - 2 months
-- [ ] Distribute rewards to users going through pathways & quests
-- [ ] Protocol fee on pathway & quest creation
-- [ ] Browse public profiles and display badges unlocked
-- [ ] Use nft.storage to generate the tokenUris of the NFT reward with custom metadata
-- [ ] Subgraph consumption for quest verification (eg: query snapshot subgraph for snapshot-voter type quests)
+- [x] Distribute rewards to users going through pathways & quests
+- [x] Protocol fee on pathway & quest creation
+- [x] Browse public profiles and display badges unlocked
+- [x] Use nft.storage to generate the tokenUris of the NFT reward with custom metadata
+- [ ] WIP - Subgraph consumption for quest verification (eg: query snapshot subgraph for snapshot-voter type quests)
 - [ ] Deploy our own subgraph (scope to be defined)
